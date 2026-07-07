@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>统计 - 公路刷题系统</title>
+    <link rel="stylesheet" href="styles.css?v=20260707-1" />
+  </head>
+  <body data-page="stats">
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">学习统计</p>
+          <h1>专题进度</h1>
+        </div>
+      </header>
+
+      <main class="page-shell">
+        <section class="summary-grid">
+          <article class="metric-card">
+            <span>总题数</span>
+            <strong id="totalQuestions">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>已作答</span>
+            <strong id="answeredQuestions">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>正确率</span>
+            <strong id="accuracyRate">0%</strong>
+          </article>
+          <article class="metric-card">
+            <span>错题数</span>
+            <strong id="mistakeCount">0</strong>
+          </article>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <p class="section-kicker">按专题</p>
+            <h2>练习进度</h2>
+          </div>
+          <div id="chapterStats" class="review-list"></div>
+        </section>
+      </main>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="chapters.html">专题</a>
+        <a href="practice.html">练习</a>
+        <a href="review.html">复习</a>
+      </nav>
+    </div>
+
+    <script src="app.js?v=20260707-1"></script>
+    <script src="pages.js?v=20260707-1"></script>
+  </body>
+</html>

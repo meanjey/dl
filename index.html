@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>首页 - 公路刷题系统</title>
+    <link rel="stylesheet" href="styles.css?v=20260707-1" />
+  </head>
+  <body data-page="home">
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">简单好用的本地刷题页</p>
+          <h1>公路刷题系统</h1>
+        </div>
+      </header>
+
+      <main class="page-shell">
+        <section class="summary-grid">
+          <article class="metric-card">
+            <span>总题数</span>
+            <strong id="totalQuestions">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>已作答</span>
+            <strong id="answeredQuestions">0</strong>
+          </article>
+          <article class="metric-card">
+            <span>正确率</span>
+            <strong id="accuracyRate">0%</strong>
+          </article>
+          <article class="metric-card">
+            <span>错题数</span>
+            <strong id="mistakeCount">0</strong>
+          </article>
+        </section>
+
+        <section class="card-grid">
+          <a class="feature-card feature-card-primary" href="practice.html?mode=sequential">
+            <span>顺序刷题</span>
+            <strong>从第 1 题开始，逐题练习</strong>
+          </a>
+          <a class="feature-card" href="practice.html?mode=random">
+            <span>随机练习</span>
+            <strong>打乱顺序，适合查漏补缺</strong>
+          </a>
+          <a class="feature-card" href="review.html">
+            <span>错题复习</span>
+            <strong>集中处理做错和收藏的题</strong>
+          </a>
+          <a class="feature-card" href="chapters.html">
+            <span>按专题刷题</span>
+            <strong>按题号区间快速进入</strong>
+          </a>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <p class="section-kicker">继续练习</p>
+            <h2>上次进度</h2>
+          </div>
+          <a id="continuePractice" class="continue-card" href="practice.html?mode=sequential">
+            <span id="continueLabel">还没有开始</span>
+            <strong id="continueTitle">点击进入开始刷题</strong>
+          </a>
+        </section>
+      </main>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html" class="active">首页</a>
+        <a href="chapters.html">专题</a>
+        <a href="practice.html">练习</a>
+        <a href="review.html">复习</a>
+      </nav>
+    </div>
+
+    <script src="app.js?v=20260707-1"></script>
+    <script src="pages.js?v=20260707-1"></script>
+  </body>
+</html>

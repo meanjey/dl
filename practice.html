@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>练习 - 公路刷题系统</title>
+    <link rel="stylesheet" href="styles.css?v=20260707-1" />
+  </head>
+  <body data-page="practice">
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow" id="modeLabel">练习模式</p>
+          <h1 id="setTitle">题库练习</h1>
+        </div>
+      </header>
+
+      <main class="page-shell practice-shell">
+        <section class="toolbar">
+          <button class="chip-button" type="button" data-mode-link="sequential">顺序</button>
+          <button class="chip-button" type="button" data-mode-link="random">随机</button>
+          <button class="chip-button" type="button" data-mode-link="mistakes">错题</button>
+          <button class="chip-button" type="button" data-mode-link="favorites">收藏</button>
+        </section>
+
+        <section class="panel">
+          <div class="practice-head">
+            <div class="progress-copy">
+              <span id="questionIndex">1 / 1</span>
+              <span id="questionMeta">单选题</span>
+            </div>
+            <div class="quick-stats">
+              <span>已答 <b id="answeredCount">0</b></span>
+              <span>答对 <b id="correctCount">0</b></span>
+              <span>答错 <b id="wrongCount">0</b></span>
+            </div>
+          </div>
+
+          <div class="progress-bar" aria-hidden="true">
+            <span id="progressFill"></span>
+          </div>
+
+          <div class="question-topline">
+            <span id="questionScope" class="pill">专题</span>
+            <button id="favoriteQuestion" class="text-button" type="button">收藏</button>
+          </div>
+
+          <h2 id="questionText" class="question-text">加载中...</h2>
+          <div id="optionsList" class="options-list"></div>
+          <div id="feedback" class="feedback" hidden></div>
+
+          <div class="question-actions">
+            <button id="prevQuestion" class="ghost-button" type="button">上一题</button>
+            <button id="submitAnswer" class="primary-button" type="button">提交</button>
+            <button id="nextQuestion" class="ghost-button" type="button">下一题</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <p class="section-kicker">答题卡</p>
+            <h2>当前组题目</h2>
+          </div>
+          <div id="answerGrid" class="answer-grid"></div>
+          <div id="setSummary" class="set-summary" hidden></div>
+        </section>
+      </main>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="chapters.html">专题</a>
+        <a href="practice.html" class="active">练习</a>
+        <a href="review.html">复习</a>
+      </nav>
+    </div>
+
+    <script src="app.js?v=20260707-1"></script>
+  </body>
+</html>

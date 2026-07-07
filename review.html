@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>复习 - 公路刷题系统</title>
+    <link rel="stylesheet" href="styles.css?v=20260707-1" />
+  </head>
+  <body data-page="review">
+    <div class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">复习中心</p>
+          <h1>错题与收藏</h1>
+        </div>
+      </header>
+
+      <main class="page-shell">
+        <section class="card-grid">
+          <a class="feature-card feature-card-primary" href="practice.html?mode=mistakes">
+            <span>错题重练</span>
+            <strong>只刷做错过的题</strong>
+          </a>
+          <a class="feature-card" href="practice.html?mode=favorites">
+            <span>收藏重练</span>
+            <strong>只刷手动收藏的题</strong>
+          </a>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <p class="section-kicker">自动记录</p>
+            <h2>错题列表</h2>
+          </div>
+          <div id="mistakeList" class="review-list"></div>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <p class="section-kicker">手动标记</p>
+            <h2>收藏列表</h2>
+          </div>
+          <div id="favoriteList" class="review-list"></div>
+        </section>
+      </main>
+
+      <nav class="site-nav" aria-label="主导航">
+        <a href="index.html">首页</a>
+        <a href="chapters.html">专题</a>
+        <a href="practice.html">练习</a>
+        <a href="review.html" class="active">复习</a>
+      </nav>
+    </div>
+
+    <script src="app.js?v=20260707-1"></script>
+    <script src="pages.js?v=20260707-1"></script>
+  </body>
+</html>
